@@ -5,7 +5,6 @@ import { formatPris } from "../utils/format.ts";
 
 // Fel 1
 export function KlassBugg() {
-  // @ts-expect-error class är fel i JSX. Ta bort den här kommentaren när du rättat felet.
   return <div className="kort">Hej</div>;
 }
 
@@ -13,8 +12,7 @@ export function KlassBugg() {
 export function EtikettBugg() {
   return (
     <>
-      {/* @ts-expect-error for är fel i JSX. Ta bort kommentaren när du rättat felet. */}
-      <label for="namn">Ditt namn</label>
+      <label htmlFor="namn">Ditt namn</label>
       <input id="namn" />
     </>
   );
