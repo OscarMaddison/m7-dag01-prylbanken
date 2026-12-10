@@ -20,7 +20,7 @@ export function EtikettBugg() {
 
 // Fel 3
 export function KlammerBugg() {
-  return <p>formatPris(40)</p>;
+  return <p>{formatPris(40)}</p>;
 }
 void formatPris; // (hindrar varning om oanvänd import tills du rättat fel 3)
 
