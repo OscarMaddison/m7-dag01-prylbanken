@@ -26,8 +26,7 @@ void formatPris; // (hindrar varning om oanvänd import tills du rättat fel 3)
 
 // Fel 4
 export function StilBugg() {
-  // @ts-expect-error style vill ha ett objekt. Ta bort kommentaren när du rättat felet.
-  return <p style="color: red">Varning</p>;
+  return <p style={{color: "red"}}>Varning</p>;
 }
 
 // Fel 5
